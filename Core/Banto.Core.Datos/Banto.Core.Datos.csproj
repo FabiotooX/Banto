@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<ItemGroup>
+		<ProjectReference Include="..\Banto.Core.Negocio\Banto.Core.Negocio.csproj" />
+	</ItemGroup>
+
+</Project>

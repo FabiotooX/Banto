@@ -488,3 +488,7 @@ $RECYCLE.BIN/
 
 # Instrucciones personales para Claude Code
 CLAUDE.md
+
+# Planes y revisiones que genera Claude Code
+Documentacion/Plan/
+Documentacion/Revision/

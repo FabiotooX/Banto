@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Api/">
+    <Project Path="Api/Banto.Api.Modelos/Banto.Api.Modelos.csproj" />
+    <Project Path="Api/Banto.Api/Banto.Api.csproj" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="Core/Banto.Core.Datos/Banto.Core.Datos.csproj" />
+    <Project Path="Core/Banto.Core.Entidades/Banto.Core.Entidades.csproj" />
+    <Project Path="Core/Banto.Core.Negocio/Banto.Core.Negocio.csproj" />
+    <Project Path="Core/Banto.Core.Recursos/Banto.Core.Recursos.csproj" />
+  </Folder>
+  <Folder Name="/Test/">
+    <Project Path="Test/Banto.Test/Banto.Test.csproj" />
+  </Folder>
+</Solution>
